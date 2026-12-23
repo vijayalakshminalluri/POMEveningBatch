@@ -1,0 +1,6 @@
+Supplier Number Found in Table: Supplier-00000003094
+Complete Supplier Row:
+		
+Purchase Now
+	Purchases	Stock Items	Supplier-00000003094	VLS	VLSTech	787578576	88976577654	Rp 0.00	No
+Complete Supplier Row:

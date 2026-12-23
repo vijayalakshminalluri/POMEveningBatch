@@ -1,0 +1,20 @@
+Customer Number Found in Table: Customer-00000002444
+Complete Customer Row:
+	
+	
+Sale Now
+	
+Sales
+	
+Customer-00000002444
+	
+TechM
+	
+QTech9874
+	
+78745556
+	
+8897437654
+	
+Rp 0.00
+Complete Customer Row:
