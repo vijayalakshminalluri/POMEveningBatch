@@ -1,0 +1,20 @@
+Customer Number Found in Table: Customer-00000002440
+Complete Customer Row:
+	
+	
+Sale Now
+	
+Sales
+	
+Customer-00000002440
+	
+HCL
+	
+Qedge
+	
+78956650
+	
+8897678761
+	
+Rp 0.00
+Complete Customer Row:

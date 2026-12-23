@@ -1,0 +1,26 @@
+{
+  "name": "pom_framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+     "Single-data": "npx playwright test tests/SingleData.spec.ts",
+    "Using-Jsonfile": "npx playwright test tests/MultipleDataUsingJson.spec.ts"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0",
+    "dotenv": "^18.0.10",
+    "monocart-reporter": "^2.15.1"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

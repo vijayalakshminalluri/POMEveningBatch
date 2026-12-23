@@ -1,0 +1,20 @@
+Customer Number Found in Table: Customer-00000002441
+Complete Customer Row:
+	
+	
+Sale Now
+	
+Sales
+	
+Customer-00000002441
+	
+Quest
+	
+Qedge
+	
+789576651
+	
+8897678792
+	
+Rp 0.00
+Complete Customer Row:

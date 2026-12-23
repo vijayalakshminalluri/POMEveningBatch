@@ -1,0 +1,24 @@
+Supplier Number Found in Table: Supplier-00000003070
+Complete Supplier Row:
+	
+	
+Purchase Now
+	
+Purchases
+	
+Stock Items
+	
+Supplier-00000003070
+	
+Capgemini
+	
+Qedge
+	
+78957665
+	
+889767879
+	
+Rp 0.00
+	
+No
+Complete Supplier Row:

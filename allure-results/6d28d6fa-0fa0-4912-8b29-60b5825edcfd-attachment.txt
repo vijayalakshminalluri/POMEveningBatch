@@ -1,0 +1,20 @@
+Customer Number Found in Table: Customer-00000002422
+Complete Customer Row:
+	
+	
+Sale Now
+	
+Sales
+	
+Customer-00000002422
+	
+Tawant
+	
+Tech9874
+	
+78045556
+	
+8897437651
+	
+Rp 0.00
+Complete Customer Row:

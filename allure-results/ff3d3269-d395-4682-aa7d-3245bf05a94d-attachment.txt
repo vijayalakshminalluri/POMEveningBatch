@@ -1,0 +1,24 @@
+Supplier Number Found in Table: Supplier-00000003089
+Complete Supplier Row:
+	
+	
+Purchase Now
+	
+Purchases
+	
+Stock Items
+	
+Supplier-00000003089
+	
+TCS
+	
+Qedge
+	
+7895665
+	
+889767876
+	
+Rp 0.00
+	
+No
+Complete Supplier Row:
